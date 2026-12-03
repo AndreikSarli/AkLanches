@@ -1,64 +1,35 @@
-﻿# 🍔 AkLanches
+# AK Lanches — Console
 
-Sistema de pedidos de uma lanchonete desenvolvido em **C#** como projeto acadêmico para praticar conceitos de **Programação Orientada a Objetos (POO)**.
+Sistema de pedidos de uma lanchonete desenvolvido em C# durante a primeira sprint de Back-End do curso Ford Enter/SENAI. O projeto utiliza o console para praticar programação orientada a objetos e regras de negócio.
 
-## 📌 Sobre o projeto
+## Funcionalidades
 
-O sistema funciona pelo console e permite montar e gerenciar pedidos de uma lanchonete.
+- Adicionar lanches, bebidas e ingredientes extras.
+- Escolher tamanhos de bebida de 300, 500 ou 700 ml.
+- Editar e remover itens antes de finalizar o pedido.
+- Calcular o subtotal e aplicar 10% de desconto em pedidos a partir de R$ 30,00.
+- Finalizar o pedido e tratar entradas inválidas.
 
-É possível adicionar lanches, escolher ingredientes extras, adicionar bebidas e escolher seus tamanhos. Também é possível editar ou remover itens antes de finalizar o pedido.
+## Tecnologias
 
-## ⚙️ Funcionalidades
+C#, .NET 10 e Visual Studio.
 
-* Adicionar lanches ao pedido
-* Adicionar ingredientes extras
-* Adicionar bebidas
-* Escolher o tamanho da bebida:
+## Como executar
 
-  * 300ml
-  * 500ml
-  * 700ml
-* Editar itens do pedido
-* Remover itens do pedido
-* Calcular o subtotal
-* Aplicar desconto em pedidos a partir de R$ 30,00
-* Finalizar o pedido
-* Tratamento de entradas inválidas
+Com o SDK .NET 10 instalado, clone o repositório e execute na raiz:
 
-## 📚 Conceitos praticados
+```bash
+dotnet run --project AkLanches
+```
 
-Durante o desenvolvimento foram utilizados conceitos de C# e POO, como:
+Também é possível abrir a solução `AkLanches.slnx` no Visual Studio e executar o projeto.
 
-* Classes e objetos
-* Construtores
-* Propriedades e encapsulamento
-* Herança
-* Polimorfismo
-* Interfaces
-* Listas (`List<T>`)
-* Métodos
-* Estruturas condicionais e de repetição
-* Tratamento de exceções
+## Aprendizado
 
-## 🛠️ Tecnologias
+Foram trabalhados conceitos de classes, objetos, construtores, encapsulamento, herança, polimorfismo, interfaces, listas, métodos e tratamento de exceções.
 
-* C#
-* .NET
-* Visual Studio
+Este projeto representa a primeira etapa da AK Lanches. A modelagem de banco de dados e a API foram desenvolvidas nas sprints seguintes, em etapas separadas.
 
-## ▶️ Como executar
+## Autor
 
-1. Clone este repositório ou baixe os arquivos do projeto.
-2. Abra o projeto no **Visual Studio**.
-3. Abra a solução/projeto do AkLanches.
-4. Execute o projeto pelo Visual Studio.
-5. O sistema será iniciado no console e apresentará o menu principal.
-
-## 🎓 Objetivo
-
-Este projeto foi desenvolvido como parte dos estudos de **Programação Orientada a Objetos**, com o objetivo de praticar a criação de classes, herança, polimorfismo, interfaces e outras funcionalidades da linguagem C#.
-
-## 👨‍💻 Autor
-
-**Andreik El-Sarli**
-
+Andreik El-Sarli
